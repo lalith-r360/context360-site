@@ -3,6 +3,7 @@
 The landing page for Context360. Plain HTML, CSS and JavaScript: no build step, and nothing loaded from other sites.
 
 - `index.html` holds the words.
+- `install.html` shows how to install the app, what the security warnings mean and how to sign in.
 - `style.css` holds the look.
 - `flow.js` runs the interactive data flow and the picture viewer. The stops are in `NODES` and the steps in `FLOWS`.
 
