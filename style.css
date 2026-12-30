@@ -28,7 +28,7 @@ h1{font-size:clamp(38px,6.200vw,68px);line-height:1.04;font-weight:700;letter-sp
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .cards li{scroll-margin-top:110px}
 .photo{display:block;width:100%;aspect-ratio:20/19;padding:0;border:0;border-radius:16px;overflow:hidden;background:var(--bg);position:relative}
-.photo span{position:absolute;left:11%;top:13%;right:0;bottom:0;border-radius:14px 0 0;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgb(0 0 0/.18);transition:transform .35s}.photo:hover span{transform:translate(-6px,-6px)}
+.photo span{position:absolute;left:11%;top:13%;right:-6px;bottom:-6px;border-radius:14px 0 0;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgb(0 0 0/.18);transition:transform .35s}.photo:hover span{transform:translate(-6px,-6px)}
 .photo img{position:absolute;display:block;width:var(--w);height:auto;max-width:none;left:var(--x);top:var(--y)}
 .cards h2{font-size:17px;font-weight:600;margin-top:13px;letter-spacing:-.01em}.cards p{color:var(--soft);font-size:15px;margin-top:3px}.cards .meta{color:var(--ink);font-weight:500;margin-top:8px}
 @media(max-width:980px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cards{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:16/11}}
