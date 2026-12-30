@@ -15,7 +15,8 @@ section{padding-block:clamp(44px,6vw,80px)}.tight{padding-top:0}
 
 header{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #ebebeb}
 .bar{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
-.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:20px;letter-spacing:-.03em;color:var(--deep)}
+/* The 360 is as tall as a capital letter, and stands on the same line. */
+.logo{font-weight:700;font-size:25px;letter-spacing:-.035em;color:var(--deep);white-space:nowrap}.logo svg{height:.745em;width:auto;margin-left:.07em;fill:currentColor;stroke:none;vertical-align:baseline}
 header nav{display:flex;gap:2px}header nav a{padding:11px 14px;border-radius:99px;font-size:15px;font-weight:500}header nav a:hover{background:var(--pale)}
 @media(max-width:720px){header nav a:not([href="#flow"]){display:none}}
 
